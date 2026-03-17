@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Trishu ✨</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
+
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+
+body{
+font-family:'Poppins',sans-serif;
+background:linear-gradient(135deg,#ff9a9e,#fad0c4,#fbc2eb);
+color:#333;
+overflow-x:hidden;
+}
+
+section{
+min-height:100vh;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+padding:40px 20px;
+text-align:center;
+}
+
+h1{
+font-family:'Dancing Script',cursive;
+font-size:60px;
+margin-bottom:20px;
+}
+
+h2{
+margin-bottom:20px;
+font-weight:600;
+}
+
+button{
+padding:12px 28px;
+border:none;
+border-radius:30px;
+background:#ff4b6e;
+color:white;
+font-size:16px;
+cursor:pointer;
+margin-top:25px;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.05);
+}
+
+/* HOME */
+.home{
+position:relative;
+}
+
+.photo-frame{
+width:200px;
+height:200px;
+border-radius:50%;
+overflow:hidden;
+border:5px solid white;
+margin-top:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.photo-frame img{
+width:100%;
+height:100%;
+object-fit:cover;
+}
+
+.popup{
+background:white;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 25px rgba(0,0,0,0.2);
+max-width:500px;
+}
+
+/* GALLERY */
+.gallery{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:900px;
+width:100%;
+}
+
+.card{
+background:white;
+padding:15px;
+border-radius:15px;
+box-shadow:0 10px 20px rgba(0,0,0,0.15);
+}
+
+.card img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* MY PHOTOS */
+.myphotos{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+max-width:900px;
+}
+
+/* FINAL */
+.final{
+position:relative;
+}
+
+.heart{
+position:absolute;
+font-size:20px;
+animation:float 6s infinite;
+opacity:0.6;
+}
+
+@keyframes float{
+0%{transform:translateY(0)}
+50%{transform:translateY(-200px)}
+100%{transform:translateY(0)}
+}
+
+/* STARS */
+.star{
+position:absolute;
+width:3px;
+height:3px;
+background:white;
+border-radius:50%;
+animation:twinkle 2s infinite alternate;
+}
+
+@keyframes twinkle{
+from{opacity:0.3}
+to{opacity:1}
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- PAGE 1 HOME -->
+<section class="home">
+
+<div id="stars"></div>
+
+<h1>✨ Happy Birthday Trishu ✨</h1>
+<p>A small surprise made just for you.</p>
+
+<div class="photo-frame">
+
+<!-- REPLACE WITH TRISHU PHOTO -->
+<img src="trishu.jpg">
+
+</div>
+
+<button onclick="nextSection(1)">Open Your Surprise 💌</button>
+
+</section>
+
+
+<!-- PAGE 2 NOTE -->
+<section>
+
+<div class="popup">
+
+<h2>Happy Birthday Trishu 🎂</h2>
+
+<p>
+Hey Trishu,<br><br>
+Today is your special day and I just wanted to wish you happiness, peace and beautiful moments ahead.
+
+You truly deserve good things in life and I hope this year brings you lots of smiles and wonderful memories.
+
+This small page is just a tiny way of saying — Happy Birthday.
+
+</p>
+
+<button onclick="nextSection(2)">Continue →</button>
+
+</div>
+
+</section>
+
+
+<!-- PAGE 3 HER PHOTOS -->
+<section>
+
+<h2>Some Beautiful Moments 📸</h2>
+
+<div class="gallery">
+
+<div class="card">
+<img src="photo1.jpg">
+<p>One of my favorite smiles.</p>
+</div>
+
+<div class="card">
+<img src="photo2.jpg">
+<p>A moment worth remembering.</p>
+</div>
+
+<div class="card">
+<img src="photo3.jpg">
+<p>Just a beautiful memory.</p>
+</div>
+
+<div class="card">
+<img src="photo4.jpg">
+<p>This picture always feels special.</p>
+</div>
+
+</div>
+
+<button onclick="nextSection(3)">Next Page</button>
+
+</section>
+
+
+<!-- PAGE 4 MY PHOTOS -->
+<section>
+
+<h2>From My Side</h2>
+
+<div class="myphotos">
+
+<div class="card">
+<img src="me1.jpg">
+</div>
+
+<div class="card">
+<img src="me2.jpg">
+</div>
+
+<div class="card">
+<img src="me3.jpg">
+</div>
+
+</div>
+
+<p style="margin-top:20px">
+Just sharing a few moments from my side too.
+</p>
+
+<button onclick="nextSection(4)">Final Message →</button>
+
+</section>
+
+
+<!-- PAGE 5 FINAL -->
+<section class="final">
+
+<h1>Happy Birthday Once Again 🎉</h1>
+
+<p style="max-width:600px">
+I just wanted to end this little page by wishing you a very happy birthday again.
+
+May your days be bright, your dreams come true, and your life stay full of good moments.
+
+Take care and keep smiling.
+</p>
+
+<p style="margin-top:30px">Made with warmth by Ashu ❤️</p>
+
+</section>
+
+
+<script>
+
+function nextSection(num){
+
+document.querySelectorAll('section')[num].scrollIntoView({
+behavior:'smooth'
+});
+
+}
+
+/* STARS */
+
+const starContainer=document.getElementById('stars');
+
+for(let i=0;i<60;i++){
+
+let star=document.createElement('div');
+star.className='star';
+
+star.style.top=Math.random()*100+'%';
+star.style.left=Math.random()*100+'%';
+
+starContainer.appendChild(star);
+
+}
+
+/* HEARTS */
+
+for(let i=0;i<20;i++){
+
+let heart=document.createElement('div');
+heart.className='heart';
+heart.innerHTML='❤️';
+
+heart.style.left=Math.random()*100+'%';
+heart.style.bottom='0';
+
+heart.style.animationDuration=(4+Math.random()*4)+'s';
+
+
+
+document.querySelector('.final').appendChild(heart);
+
+}
+
+</script>
+
+</body>
+</html>
